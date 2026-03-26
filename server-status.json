@@ -1,0 +1,6 @@
+{
+  "online": true,
+  "playerCount": 12,
+  "maxPlayers": 100,
+  "players": ["Steve", "Alex", "Notch"]
+}
